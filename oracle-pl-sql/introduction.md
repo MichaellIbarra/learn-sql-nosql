@@ -51,6 +51,21 @@ docker run -d ^
 ```
 ### Comandos útiles
 - sqlplus / as sysdba
+- sqlplus system/YourPassword123@localhost:1521/XE
+- sqlplus hr/hr@localhost:1521/XE
+- SELECT * FROM v$version;
+- SELECT username FROM dba_users;
+- ALTER USER hr ACCOUNT UNLOCK;
+- ALTER USER hr IDENTIFIED BY newpassword;
+- SHOW USER;
+- SHOW CON_NAME;
+- DESC nombre_tabla;
+- SET LINESIZE 200;
+- SET PAGESIZE 100;
+- COLUMN nombre_columna FORMAT A30;
+- SPOOL salida.txt;
+- @script.sql;
+- EXIT;
 
 # Términos comunes
 - procedural: Relacionado con la programación que utiliza procedimientos o rutinas para realizar tareas específicas.
